@@ -1,0 +1,13 @@
+# Terraform stuff to ignore
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Optional: you can keep this tracked if you want reproducible providers
+# .terraform.lock.hcl.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+.terraform.lock.hcl
